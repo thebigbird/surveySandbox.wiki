@@ -1,12 +1,16 @@
-This is the wiki page for the ~degree survey item.
+# This is the wiki page for the ~degree survey item.
 
-Question:
+## Question:
+Are you currently enrolled in a degree program at Duke Divinity School?
 
-Question Type:
+## Question Type:
+MC
 
-Response Options:
+## Response Options:
+* Yes
+* No
 
 Source:
+None
 
 Notes on pretest:
-
